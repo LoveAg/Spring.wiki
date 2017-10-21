@@ -4,7 +4,13 @@
 3. Spring Tool Suite(STS) Download
 
 ### 프로젝트 생성
+Dynamic Web Project 생성 중 마지막 단계에서 web.xml 관련 체크박스 체크 > 생성 > webContents 밑에 index.jsp 생성해서 확인
+(서버 톰캣 설치 및 실행)    
 
+프로젝트 우측 클릭 > configure > convert to maven .. > 
+mavenRepository > spring-web/ spring-webmvc / aspectjweaver / jstl / jackson-databind > dependency 각각 추가 
+
+    
 ### DI
 1. xml
 2. 
